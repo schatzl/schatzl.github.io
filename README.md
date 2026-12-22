@@ -14,7 +14,8 @@ The repository root is the complete static site and can be copied 1:1 to any web
 index.html             start page (German and English, switch via ?lang=en)
 imprint.html           imprint
 privacy.html           privacy statement
-favicon.svg
+favicon.svg            source of the icon
+favicon.ico, favicon-192.png, apple-touch-icon.png   rendered from favicon.svg
 .nojekyll              serves the files as they are, without Jekyll
 assets/css/site.css
 assets/js/canonical-host.js   forwards schatzl.github.io to schatzl.work
