@@ -1,0 +1,5 @@
+# Crawlers may read the site and the excerpt.
+# Everything else in /downloads/ is off limits, including files added later.
+User-agent: *
+Allow: /downloads/schatten-werfen-excerpt.pdf
+Disallow: /downloads/
