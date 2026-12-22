@@ -196,8 +196,8 @@ body { transition: opacity 0.2s ease; }
   .split > .spine { height: 20px; }
   .hero { height: auto; display: flex; flex-direction: column; }
   .lang-toggle { position: static; justify-content: flex-end; padding: 12px var(--edge) 0; }
-  .hero__title-col { width: 62%; padding: 24px 0 28px var(--edge); }
-  .hero__title { position: static; font-size: 44px; line-height: 1.08; }
+  .hero__title-col { width: 62%; padding: 24px 0 28px var(--edge); display: flex; justify-content: flex-end; }
+  .hero__title { position: static; flex: none; font-size: min(44px, 11.5vw); line-height: 1.08; }
   .hero__bars { display: flex; flex-direction: column; gap: 10px; padding: 32px 0; }
   .bar { position: static; }
   .bar--1 { width: 62%; height: 64px; padding-right: 18px; }
